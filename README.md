@@ -25,7 +25,8 @@ Full write-ups are in the portfolio repo: **[portfolio](https://github.com/Impli
 |---|---|---|
 | Implifire site and funnels | Marketing site, free strategy session funnel, offer pages, partner job listing | [implifire.com](https://implifire.com) · [strategy](https://strategy.implifire.com) · [grow](https://grow.implifire.com) |
 | SocialPro | Multi-tenant social content app: AI drafts, approval queue, scheduling, Stripe billing | [implifire-socialpro.vercel.app](https://implifire-socialpro.vercel.app) |
-| Ignite OS | Interview-led "build around your business" system, sales pages plus a working prototype | [grow.implifire.com/ignite](https://grow.implifire.com/ignite) |
+| Implifire Agents | Function-specific AI agents for businesses that lose leads, from $99/agent, with sales pages for each agent and industry | [grow.implifire.com/ignite](https://grow.implifire.com/ignite) |
+| Ignite OS (in development) | A $29/mo learn-as-you-grow app that interviews the owner and builds their hub around them | not public yet |
 | Business Score (preview) | Free website and Google profile check with a gated report | [implifire-score-preview.vercel.app](https://implifire-score-preview.vercel.app) |
 | Pad Scout | Site-selection scoring and report tool for ice vending operators (demo mode) | [pad-scout.vercel.app](https://pad-scout.vercel.app) |
 | Manufacturing ERP | RFQ to quote to job traveler to purchasing, built for a metal fabrication shop | case study |
